@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+html {
+  scroll-behavior: smooth;
+}
+.swiper-pagination-bullet {
+  background: #6d28d9;
+  opacity: 0.4;
+}
+
+.swiper-pagination-bullet-active {
+  background: linear-gradient(to right, #a855f7, #3b82f6);
+  opacity: 1;
+}
+.swiper-slide {
+  display: flex;
+  justify-content: center;
+}
